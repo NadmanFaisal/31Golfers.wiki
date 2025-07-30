@@ -4,7 +4,7 @@
 
 ### Authorization and authentication
 
-* The system shall allow users to sign in to the system
+* The system shall allow users to sign in to the system [#9](https://github.com/NadmanFaisal/31Golfers/issues/9)
 * The system shall allow users to log in to the system
 * The system shall allow concurrent user usage
 * The system shall keep the current user logged in
