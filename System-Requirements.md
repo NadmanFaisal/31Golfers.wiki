@@ -11,7 +11,7 @@
 
 ### Weather-Based Recommendations
 
-* The system shall retrieve real-time weather data, including temperature, precipitation, thunderstorm alerts, and wind conditions.
+* The system shall retrieve real-time weather data, including temperature, precipitation, thunderstorm alerts, and wind conditions. [#11](https://github.com/NadmanFaisal/31Golfers/issues/11)
 * The system shall recommend how many holes can be played under current weather conditions.
   * As a golfer, I want to see how many holes I can play given the current weather, so I can plan my session.
 * The system shall determine whether it is suitable to play an 18-hole golf game based on current weather conditions.
