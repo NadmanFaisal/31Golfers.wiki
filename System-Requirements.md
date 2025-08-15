@@ -13,9 +13,9 @@
 
 * The system shall retrieve real-time weather data, including temperature, precipitation, thunderstorm alerts, and wind conditions. [#11](https://github.com/NadmanFaisal/31Golfers/issues/11)
 * The system shall recommend how many holes can be played under current weather conditions.
-  * As a golfer, I want to see how many holes I can play given the current weather, so I can plan my session.
+  * As a golfer, I want to see how many holes I can play given the current weather, so I can plan my session. [#13](https://github.com/NadmanFaisal/31Golfers/issues/13)
 * The system shall determine whether it is suitable to play an 18-hole golf game based on current weather conditions.
-  * As a golfer, I want to see how long it will take to play 18-hole game, so I can schedule accordingly.
+  * As a golfer, I want to see how long it will take to play 18-hole game, so I can schedule accordingly. [#13](https://github.com/NadmanFaisal/31Golfers/issues/13)
 * The system shall determine whether it is suitable to play a player-selected hole number game based on current weather conditions.
   * As a golfer, I want to know how long it will take to play a certain number of holes in current conditions so I can schedule my time.
 * The system shall calculate estimated playing time for a given number of holes based on current weather conditions using a dynamic rule-based model.
