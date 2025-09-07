@@ -23,9 +23,9 @@
 ### Game Management
 
 * The system shall allow users to start a new game session and select the number of holes to play.
-  * As a golfer, I want to start a new game and select the number of holes I’ll play so I can begin tracking my score.
+  * As a golfer, I want to start a new game and select the number of holes I’ll play so I can begin tracking my score. [#15](https://github.com/NadmanFaisal/31Golfers/issues/15)
 * The system shall track scores for each hole per player in the group.
-  * As a golfer, I want to enter strokes per hole during the game so I can keep track of my performance.
+  * As a golfer, I want to enter strokes per hole during the game so I can keep track of my performance. [#15](https://github.com/NadmanFaisal/31Golfers/issues/15)
 * The system shall allow the user to view a summary of scores at the end of the game.
   * As a golfer, I want to view the total score after the round, so I can review how I and my group did.
 
